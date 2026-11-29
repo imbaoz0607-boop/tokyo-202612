@@ -1012,7 +1012,7 @@
 .taxGuide { color: #2d2a26; font-family: inherit; font-size: 14px; line-height: 1.5; max-width: 100%; }
 .taxGuide * { box-sizing: border-box; }
 .taxGuide .taxTableScroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-bottom: 20px; }
-.taxGuide table { border-collapse: collapse; width: 100%; min-width: 650px; text-align: left; font-size: 13px; }
+.taxGuide table { border-collapse: collapse; width: 100%; min-width: 850px; text-align: left; font-size: 13px; }
 .taxGuide th { background: #e9edf4; font-weight: 600; }
 .taxGuide th, .taxGuide td { padding: 9px 10px; border-bottom: 1px solid #e3e6ee; vertical-align: top; }
 .taxGuide h3 { font-size: 16px; font-weight: 600; margin: 16px 0 10px; }
@@ -1368,12 +1368,12 @@
 <section class="taxGuide" aria-label="退稅公司比較">
   <div class="taxTableScroll" role="region" aria-label="退稅公司比較表" tabindex="0">
     <table>
-      <thead><tr><th>服務名稱</th><th>操作方式</th><th>需要 App？</th><th>退款方式（依原始文件）</th></tr></thead>
+      <thead><tr><th>服務名稱</th><th>操作方式</th><th>退款方式（依原始文件）</th><th>主要使用店家與通路</th></tr></thead>
       <tbody>
-        <tr><td>J-TaxRefund</td><td>網頁操作</td><td>不需要</td><td>信用卡、銀行轉帳等；依合作店家而異</td></tr>
-        <tr><td>Global Blue</td><td>官方 App 登錄</td><td>需要</td><td>原始文件未載明</td></tr>
-        <tr><td>PIE VAT</td><td>官方 App＋註冊</td><td>需要</td><td>信用卡、指定銀行帳戶；部分卡片或帳戶可能不支援</td></tr>
-        <tr><td>JPrefund</td><td>網頁操作</td><td>不需要</td><td>信用卡、國際匯款等；依合作店家方案而異</td></tr>
+        <tr><td>J-TaxRefund</td><td>網頁操作</td><td>信用卡、現金</td><td><strong>藥妝與雜貨：</strong>唐吉訶德、大國藥妝、多慶屋<br><strong>電器與百貨：</strong>BicCamera、松屋銀座、ACE</td></tr>
+        <tr><td>Global Blue</td><td>官方 App 登錄</td><td>原始文件未載明</td><td><strong>大型百貨：</strong>高島屋、三越伊勢丹、大丸松坂屋、松屋<br><strong>電器行：</strong>Yodobashi（友都八喜）</td></tr>
+        <tr><td>PIE VAT</td><td>官方 App＋註冊</td><td>信用卡、指定銀行帳戶；部分卡片或帳戶可能不支援</td><td><strong>Outlet 與購物中心：</strong>三井 Outlet Park 系列、LaLaport、東急 Plaza、阿倍野 Q's Mall<br><strong>獨立門市：</strong>Montbell（部分獨立店）</td></tr>
+        <tr><td>JPrefund</td><td>網頁操作</td><td>信用卡、現金</td><td><strong>商場與百貨：</strong>AEON Mall（永旺）、PARCO<br><strong>生活與雜貨：</strong>3COINS、HANDS（台隆手創館）、阿卡將本舖、BOOKOFF、WORKMAN、思夢樂、COSMOS 藥妝</td></tr>
       </tbody>
     </table>
   </div>
@@ -1383,7 +1383,7 @@
       <div class="taxLogo"><img src="./images/TaxRefund/j-taxrefund.jpg" alt="J-TaxRefund Logo" loading="lazy"></div>
       <div><div class="taxName">J-TaxRefund</div>
         <p>操作｜掃描店家文宣、收據或結帳畫面的專用 QR Code→進入系統→登錄護照等資料</p>
-        <p>退款｜信用卡、銀行轉帳等；依合作店家而異</p>
+        <p>退款｜信用卡、現金</p>
       </div>
     </div>
     <div class="taxService">
@@ -1404,7 +1404,7 @@
       <div class="taxLogo"><img src="./images/TaxRefund/jprefund.jpg" alt="JPrefund Logo" loading="lazy"></div>
       <div><div class="taxName">JPrefund</div>
         <p>操作｜以手機或電腦連線→登錄護照資訊→設定退款帳戶</p>
-        <p>退款｜信用卡、國際匯款等；依合作店家方案而異</p>
+        <p>退款｜信用卡、現金</p>
       </div>
     </div>
   </div>
@@ -1426,6 +1426,7 @@
            <div class="taxMachineTitle">自助退現金機台</div>
            <p class="taxMachineDesc">位置：羽田機場第3航廈安檢後管制區內，111號登機門指示牌旁邊。</p>
            <p class="taxMachineDesc">退稅公司通常可透過網路辦理退回信用卡等退款方式；目前僅少數退稅公司可能提供日圓現金退款，支援業者尚未確認，須以現場機台與退稅公司公告為準。</p>
+           <p class="taxMachineDesc">現金退稅機分 Cash Japan 與 Self Tax Refund（羽田機場只有這種）。機台由購物時店家使用的退稅服務商決定；Cash Japan 支援 Global Blue、J-TaxRefund、JPrefund 等多數平台，Self Tax Refund 支援 J-TaxRefund 與 JPrefund。</p>
            <div class="gallery taxFlowGallery" aria-label="羽田機場自助退現金機台照片">
             <div class="galleryRow"><div class="gItem"><img src="./images/TaxRefund/自助退現金機台.jpg" alt="羽田機場管制區自助退現金機台" loading="lazy"/></div></div>
            </div>
