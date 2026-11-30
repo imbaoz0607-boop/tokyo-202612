@@ -1046,6 +1046,13 @@
 #tab7 .taxMachineBlock .taxMachineDesc + .taxMachineDesc { margin-top: 4px; }
 #tab7 .taxMachineBlock .taxFlowGallery { margin: 8px 0 0; }
 #tab7 .taxDiagramTitle { font-size: 15px; font-weight: 600; color: var(--text); margin: 2px 0 8px; }
+
+/* 12/4 北鎌倉與麻布台：獨立收合層，內容沿用原始時間軸與相簿 */
+#tab4 .northKamakuraCollapsible { width: 100%; min-width: 0; margin: 0; }
+#tab4 .northKamakuraCollapsible > summary { padding: 12px 8px; }
+#tab4 .northKamakuraCollapsible > .northKamakuraCollapsibleContent { padding: 0 0 12px; }
+#tab4 .northKamakuraCollapsibleContent .journeyCard { margin: 0; }
+#tab4 .northKamakuraCollapsible:last-child { border-bottom: 0; }
 </style>
 </head>
 <body>
@@ -1304,16 +1311,32 @@
  <!-- 分頁 4：12/4 北鎌倉賞楓 -->
 <section class="card daySection pagePanel" id="tab4">
 <div class="dayCardHeader">
-<div class="dayHeaderMain"><div class="dayIndex">4</div><h2 class="dayTitle">北鎌倉賞楓</h2></div>
+<div class="dayHeaderMain"><div class="dayIndex">4</div><h2 class="dayTitle">北鎌倉賞楓／麻布台之丘</h2></div>
 <div class="dayDate"></div>
 </div>
 <div class="dayBody northKamakuraDayBody">
 <div class="timeline">
   <!-- 上框：北鎌倉賞楓（步驟 1～7） -->
-  <div class="journeyCard">
-    <div class="enouraSessionTitle">北鎌倉賞楓</div>
+  <details class="infoBox preferredLineBox northKamakuraCollapsible">
+    <summary><span class="summaryText">北鎌倉賞楓</span><span class="chev">⌄</span></summary>
+    <div class="infoContent northKamakuraCollapsibleContent"><div class="journeyCard">
     <ol class="stepTimeline"><li><div class="stepNum">1</div><div class="stepBody"><div class="stepTitle">08:38～09:06 川崎站(JT04)→ JR北鎌倉站(JO08)</div><div class="stepDesc">JR川崎站搭東海道線前往戶塚站(JT06=JO10)，轉乘JR橫須賀線往逗子・久里濱方向，在北鎌倉站(JO08)下車。</div></div></li><li><div class="stepNum">2</div><div class="stepBody"><div class="stepTitle">09:15～10:30 <a class="plainLink" href="https://www.engakuji.or.jp/" target="_blank" rel="noopener noreferrer">圓覺寺(円覚寺)</a> <a class="plainLink regularWeight mapIconLink" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%86%86%E8%A6%9A%E5%AF%BA%20%E9%8E%8C%E5%80%89" target="_blank" rel="noopener noreferrer" aria-label="圓覺寺地圖" title="開啟圓覺寺地圖">🗺️</a></div><div class="stepDesc">從北鎌倉站步行約 2～3 分鐘。由總門、山門一路欣賞寺院與楓葉。</div><div class="gallery northKamakuraGallery"><div class="galleryRow"><div class="gItem"><img src="./images/Day4-Kitakamakura/1.jpg" alt="圓覺寺・紅葉石階與円覚寺石碑" loading="lazy"/></div><div class="gItem"><img src="./images/Day4-Kitakamakura/2.jpg" alt="圓覺寺・紅葉與寺院階梯" loading="lazy"/></div><div class="gItem"><img src="./images/Day4-Kitakamakura/3.jpg" alt="圓覺寺・紅葉映襯寺院建築" loading="lazy"/></div></div></div></div></li><li><div class="stepNum">3</div><div class="stepBody"><div class="stepTitle">10:30～10:45 圓覺寺 ➞ 明月院</div><div class="stepDesc">沿北鎌倉街道步行前往明月院，途中有街景可拍攝。</div></div></li><li><div class="stepNum">4</div><div class="stepBody"><div class="stepTitle">10:45～11:45 <a class="plainLink" href="https://www.trip-kamakura.com/facility/detail.php?area=2&amp;id=70" target="_blank" rel="noopener noreferrer">明月院</a> <a class="plainLink regularWeight mapIconLink" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%98%8E%E6%9C%88%E9%99%A2%20%E9%8E%8C%E5%80%89" target="_blank" rel="noopener noreferrer" aria-label="明月院地圖" title="開啟明月院地圖">🗺️</a></div><div class="stepDesc">欣賞寺院庭園與著名的悟之圓窗。</div><div class="gallery northKamakuraGallery"><div class="galleryRow"><div class="gItem"><img src="./images/Day4-Kitakamakura/4.jpg" alt="明月院・秋楓與山門" loading="lazy"/></div><div class="gItem"><img src="./images/Day4-Kitakamakura/5.jpg" alt="明月院・悟之窗圓窗庭園" loading="lazy"/></div><div class="gItem"><img src="./images/Day4-Kitakamakura/6.jpg" alt="明月院・秋楓庭園與地藏像" loading="lazy"/></div></div></div></div></li><li><div class="stepNum">5</div><div class="stepBody"><div class="stepTitle">11:45～12:45 北鎌倉午餐／咖啡</div><div class="stepDesc">在北鎌倉站周邊簡單用餐。</div></div></li><li><div class="stepNum">6</div><div class="stepBody"><div class="stepTitle">13:19～13:53 JR北鎌倉站(JO08)➞JR川崎站(JT04)</div><div class="stepDesc">JR北鎌倉站搭乘橫須賀線前往戶塚站(JO10=JT06)，轉乘東海道線至川崎(JT04)站。</div></div></li><li><div class="stepNum">7</div><div class="stepBody"><div class="stepTitle">14:00 前往OMO5 東京五反田</div></div></li></ol>
-  </div>
+    </div></div>
+  </details>
+  <!-- 下午：麻布台之丘；照片待使用者提供後另行加入，不預設不存在的圖片檔案 -->
+  <details class="infoBox preferredLineBox northKamakuraCollapsible">
+    <summary><span class="summaryText">麻布台之丘・購物＋咖啡＋聖誕市集</span><span class="chev">⌄</span></summary>
+    <div class="infoContent northKamakuraCollapsibleContent"><div class="journeyCard">
+    <ol class="stepTimeline">
+      <li><div class="stepNum">1</div><div class="stepBody"><div class="stepTitle">14:00～15:00 OMO5 東京五反田</div><div class="stepDesc">回飯店放行李、辦理入住或寄放行李，稍作休息。依北鎌倉回程時間彈性調整。</div></div></li>
+      <li><div class="stepNum">2</div><div class="stepBody"><div class="stepTitle">約15:00～15:40 五反田站➞神谷町站</div><div class="stepDesc">五反田站(A05)搭都營淺草線往押上方向，至東銀座站(A11＝H10)轉乘東京Metro日比谷線往中目黑方向，在神谷町站(H05)下車，依站內指標前往麻布台之丘。含步行、候車與轉乘預留約30～40分鐘。</div></div></li>
+      <li><div class="stepNum">3</div><div class="stepBody"><div class="stepTitle">15:40～16:30 麻布台之丘・購物 <a class="plainLink regularWeight mapIconLink" href="https://www.google.com/maps/search/?api=1&amp;query=Azabudai%20Hills%20Tokyo" target="_blank" rel="noopener noreferrer" aria-label="麻布台之丘地圖">🗺️</a></div><div class="stepDesc">先逛Tower Plaza服飾及生活選物，例如<a class="plainLink" href="https://www.azabudai-hills.com/shop_list/search.html" target="_blank" rel="noopener noreferrer">THE CONRAN SHOP TOKYO</a>、UNITED ARROWS、CABaN等；店家依當天興趣自由選擇。</div></div></li>
+      <li><div class="stepNum">4</div><div class="stepBody"><div class="stepTitle">16:30～17:15 Garden Plaza・咖啡／甜點</div><div class="stepDesc">挑一間咖啡或甜點店休息，例如％ ARABICA、中村藤吉、鈴懸或ÉCHIRÉ；不必每間都逛，亦可順路選購伴手禮。<a class="plainLink" href="https://www.azabudai-hills.com/shop_list/search.html" target="_blank" rel="noopener noreferrer">店舖資訊</a></div></div></li>
+      <li><div class="stepNum">5</div><div class="stepBody"><div class="stepTitle">17:15～18:30 麻布台之丘聖誕市集 🎄</div><div class="stepDesc">中央廣場逛聖誕木屋、拍聖誕樹與冬季燈飾、欣賞傍晚建築夜景。2026/11/21～12/25，11:00～21:00，免費入場。<a class="plainLink" href="https://www.azabudai-hills.com/sp/christmashills/201/" target="_blank" rel="noopener noreferrer">聖誕市集官方資訊</a></div></div></li>
+      <li><div class="stepNum">6</div><div class="stepBody"><div class="stepTitle">18:30～ 返回五反田／自由活動</div><div class="stepDesc">神谷町站(H05)搭日比谷線往北千住方向，在東銀座站(H10＝A11)轉乘都營淺草線往西馬込方向至五反田站(A05)。也可依體力延長逛街、吃晚餐或欣賞燈飾後再返回飯店。</div></div></li>
+    </ol>
+      </div></div>
+  </details>
 
 </div>
 </div>
